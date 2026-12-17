@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="categoryImage" type="id" />
+    <item name="categoryName" type="id" />
+    <item name="mainToolbar" type="id" />
+    <item name="categoryRecyclerView" type="id" />
+</resources>
